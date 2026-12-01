@@ -1,0 +1,13 @@
+# Puzzle inputs are personal to each account; AoC asks that they not be published
+data
+input
+input.txt
+*.in
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
