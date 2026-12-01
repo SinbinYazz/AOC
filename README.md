@@ -20,12 +20,13 @@ My solutions to [Advent of Code](https://adventofcode.com), in Python.
 
 ## Running a solution
 
-Scripts read `data` from the current directory, so run them from inside the day's folder:
+Scripts read `data` from the same folder as the script, so they can be run from anywhere:
 
 ```
-cd 2026/day01
-python part1.py
+python 2026/day01/part1.py
 ```
+
+New solutions should locate their input the same way: `Path(__file__).parent / "data"`.
 
 ## Puzzle inputs
 

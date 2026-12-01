@@ -1,6 +1,10 @@
 from collections import Counter
+from pathlib import Path
 
-with open("data") as f:
+# resolve 'data' relative to this script, so it works from any working directory
+DATA = Path(__file__).parent / "data"
+
+with open(DATA) as f:
     arr = [int(x) for x in f.read().split()]
 
 

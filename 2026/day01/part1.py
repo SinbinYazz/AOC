@@ -1,5 +1,10 @@
+from pathlib import Path
+
+# resolve 'data' relative to this script, so it works from any working directory
+DATA = Path(__file__).parent / "data"
+
 # read the file: 'with' closes it automatically when the block ends
-with open("data") as f:
+with open(DATA) as f:
     # f.read() gets the whole file as one string,
     # .split() with no argument splits on any whitespace (including newlines)
     # int(x) converts each string to an int; this is a list comprehension
