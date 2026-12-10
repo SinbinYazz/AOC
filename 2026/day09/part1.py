@@ -28,8 +28,6 @@ NEIGHBORS = [
 ]
 
 
-PRINT_GRID = False       # print the board before and after repair (only useful for small test boards)
-
 SYMBOL_FOR_BITS = {bits: symbol for symbol, bits in SYMBOL_BITS.items() if bits}
 
 # Base print time in microseconds for each symbol
@@ -158,6 +156,7 @@ def total_print_time(grid):
 if __name__ == "__main__":
     lines = [line.strip() for line in DATA.read_text().splitlines() if line.strip()]
     grid, worklist = parse_grid(lines)
+    PRINT_GRID = len(grid) <= 10                 # print the board before and after repair (only useful for small test boards)
     print(f"{len(worklist)} damaged cells to repair")
     worklist = fix_corners(grid, worklist)
     remaining = repair(grid, worklist)
